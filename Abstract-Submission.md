@@ -3,12 +3,12 @@ We put forward our innovative and pioneering approach towards developing an ‘A
 
 ## Objectives:
 - Develop a robust pipelined framework to carry out real-time pothole detection using data from multiple sensors.
-- Develop a reliable assistive system to aid the driver for real-time maneuvering of the vehicle to ensure their safety.
+- Develop a reliable assistive system to aid the driver in real-time maneuvering of the vehicle to ensure their safety.
 - Implement updates to the map by dynamically marking the geographical coordinates of potholes from the CSV file in our database as they are detected.
-- Carry out validation and performance testing across a wide range of environmental conditions and test cases address any points of failure. 
+- Carry out validation and performance testing across a wide range of environmental conditions and test cases to address any points of failure. 
 
 ## Technology Readiness Level:
-At the end of the provided timeline, we commit to presenting a prototype of our system tested and demonstrated in an operational environment (TRL-6 / TRL-7).
+At the end of the provided timeline, we commit to presenting a prototype of our system tested and demonstrated in a relevant environment (TRL-5 / TRL-6).
 
 # Image of Concept
 ![image](https://github.com/user-attachments/assets/dd9d1b25-c5eb-4888-bbac-0e805f3e6d01)
