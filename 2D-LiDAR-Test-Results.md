@@ -1,5 +1,4 @@
-**2D LiDAR used:** Slamtec A2M12
-\br
+**2D LiDAR used:** Slamtec A2M12  
 **Softwares used:** Slamtec RoboStudio, Rviz-(ROS2), VS Code
 
 ![lidar-test-1](https://github.com/user-attachments/assets/c89b280a-86b1-4b92-82b6-ba16fd180b75)
