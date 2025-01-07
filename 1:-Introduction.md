@@ -15,4 +15,3 @@ At the end of the provided timeline, we commit to presenting a prototype of our 
 
 # Image of Concept
 <img src="https://github.com/user-attachments/assets/c895fa28-60f9-4dd8-84e8-2952641a4931" width="75%"/>
-![CIM-poster-blockDiagram (1)](https://github.com/user-attachments/assets/c895fa28-60f9-4dd8-84e8-2952641a4931)
