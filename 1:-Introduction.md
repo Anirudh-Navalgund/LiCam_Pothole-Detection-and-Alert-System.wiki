@@ -14,4 +14,4 @@ This project reflects our commitment to leveraging advanced sensor technologies 
 At the end of the provided timeline, we commit to presenting a prototype of our system tested and demonstrated in a relevant environment (TRL-5 / TRL-6).
 
 # Image of Concept
-![image](https://github.com/user-attachments/assets/dd9d1b25-c5eb-4888-bbac-0e805f3e6d01)
+![CIM-poster-blockDiagram (1)](https://github.com/user-attachments/assets/c895fa28-60f9-4dd8-84e8-2952641a4931)
