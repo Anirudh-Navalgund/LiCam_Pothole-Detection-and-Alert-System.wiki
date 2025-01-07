@@ -5,9 +5,9 @@
 
 ***
 
-<img src="https://github.com/user-attachments/assets/ec03df23-62e7-4984-973b-e98050e85093" width="80%" />  
-<img src="https://github.com/user-attachments/assets/50f041cd-e69d-4310-a395-131e92640248" width="80%" />  
-<img src="https://github.com/user-attachments/assets/2d660b92-7976-42cf-ad94-7fde005f2f00" width="80%" />
+<img src="https://github.com/user-attachments/assets/ec03df23-62e7-4984-973b-e98050e85093" width="90%" />  
+<img src="https://github.com/user-attachments/assets/50f041cd-e69d-4310-a395-131e92640248" width="90%" />  
+<img src="https://github.com/user-attachments/assets/2d660b92-7976-42cf-ad94-7fde005f2f00" width="90%" />
 
 ***
 
