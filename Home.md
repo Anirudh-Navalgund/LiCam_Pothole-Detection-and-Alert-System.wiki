@@ -5,7 +5,7 @@ Welcome to the PathRakshak wiki!
 **Problem Statement**: Advanced Pothole Detection and Mitigation System
 
 **Challenge/Requirement**:
-Design an innovative and cost-effective pothole detection system that utilizes advanced technology to identify potential road hazards. This system should be capable of alerting drivers in real-time, enhancing road safety, and minimizing the risk of accidents caused by potholes. The solution must be scalable, reliable, and easy to integrate into existing vehicle systems.
+Develop an innovative and cost-effective pothole detection system that uses advanced sensors to identify road hazards. This system should be capable of alerting drivers in real-time, enhancing road safety, and minimizing the risk of accidents caused by potholes. The solution must be scalable, reliable, and easy to integrate into existing vehicle systems.  
 
 **Team Details**:
 - E Sujaya            (esujaya108@gmail.com)
