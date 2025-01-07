@@ -5,10 +5,10 @@ The system delivers audio and visual alerts to the driver upon pothole detection
 This project reflects our commitment to leveraging advanced sensor technologies to enhance road safety and deliver reliable solutions for real-world applications.
 
 ## Objectives:
-- Develop a robust pipelined framework to carry out real-time pothole detection using data from multiple sensors.
-- Develop a reliable assistive system to aid the driver in real-time maneuvering of the vehicle to ensure their safety.
-- Implement updates to the map by dynamically marking the geographical coordinates of potholes from the CSV file in our database as they are detected.
-- Carry out validation and performance testing across a wide range of environmental conditions and test cases to address any points of failure. 
+- Develop a robust framework for accurate pothole detection using data from multiple independent sensors.
+- Design a complementary system where a camera and LiDAR work together to detect potholes, ensuring reliable identification across varying conditions.
+- Provide real-time visual and audio feedback to the driver upon pothole detection, enhancing road safety.
+- Conduct validation and performance testing under diverse real-world conditions to ensure system reliability and address edge cases effectively.
 
 ## Technology Readiness Level:
 At the end of the provided timeline, we commit to presenting a prototype of our system tested and demonstrated in a relevant environment (TRL-5 / TRL-6).
