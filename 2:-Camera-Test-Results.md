@@ -4,10 +4,22 @@
 - Got an accuracy score of ~94% (in well-lit scenarios) after training for 125 epochs.
 
 ***
+## Detection of potholes using camera (YOLOv8) in well-lit conditions
+### An instance of pothole at the right with audio alert "Pothole at right, Keep left"  
+<img src="https://github.com/user-attachments/assets/2250dc48-0314-414f-8145-73bff1003ea2" width="50%" />  
+ 
+### An instance of pothole at the left with audio alert "Pothole at left, Keep right"  
+<img src="https://github.com/user-attachments/assets/4188924b-ba8a-4c98-805a-c0e259ca260f" width="50%" />  
 
-<img src="https://github.com/user-attachments/assets/ec03df23-62e7-4984-973b-e98050e85093" width="90%" />  
-<img src="https://github.com/user-attachments/assets/50f041cd-e69d-4310-a395-131e92640248" width="90%" />  
-<img src="https://github.com/user-attachments/assets/2d660b92-7976-42cf-ad94-7fde005f2f00" width="90%" />
+### An instance of pothole at center with audio alert "Pothole at center, Slow down"  
+<img src="https://github.com/user-attachments/assets/6d75e17a-925a-4b8e-a0f2-ad3d681653c1" width="50%" />  
+
+***
+
+## An instance where detection through camera resulted in false positive in low light conditions
+<img src="https://github.com/user-attachments/assets/a774248d-20d1-4880-8aa7-cf2ecdc5e41b" width="75%" />  
+
+### This calls for the need of 2D LiDAR to accurately detect potholes even in low-light conditions eliminating false positives.  
 
 ***
 
