@@ -1,8 +1,8 @@
-Welcome to the PathRakshak wiki!
+Welcome to the **LiCam** wiki!
 
-**Concept Title**: _PathRakshak_ - Seamless Detection, Ensuring Protection
+**Concept Title**: **LiCam**- Seamless Detection, Ensuring Protection
 
-**Problem Statement**: Advanced Pothole Detection and Mitigation System
+**Problem Statement**: Pothole Detection and Alert System
 
 **Challenge/Requirement**:
 Develop an innovative and cost-effective pothole detection system that uses advanced sensors to identify road hazards. This system should be capable of alerting drivers in real-time, enhancing road safety, and minimizing the risk of accidents caused by potholes. The solution must be scalable, reliable, and easy to integrate into existing vehicle systems.  
