@@ -1,7 +1,7 @@
 **Camera Test Output Results:**
 - **Camera used:** Logitech 1080p Webcam
 - Trained YOLO-v8n model on publicly available pothole dataset.
-- Got an accuracy score of ~85% after training for 125 epochs.
+- Got an accuracy score of ~94% (in well-lit scenarios) after training for 125 epochs.
 
 ***
 
