@@ -1,6 +1,6 @@
 Welcome to the **LiCam** wiki!
 
-**Concept Title**: **LiCam**- Seamless Detection, Ensuring Protection
+**Concept Title**: _LiCam_- Seamless Detection, Ensuring Protection
 
 **Problem Statement**: Pothole Detection and Alert System
 
