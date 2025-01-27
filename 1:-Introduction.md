@@ -1,6 +1,6 @@
 # Abstract
-We present our innovative approach to developing an **Advanced Pothole Detection and Mitigation System**, designed to enhance road safety by accurately detecting potholes and providing real-time feedback to the driver. This system utilizes camera-based detection and LiDAR-based analysis, working independently yet complementing each other to ensure reliable pothole identification under diverse conditions.  
-In low-light situations where the camera's visibility is reduced, the LiDAR system takes over, offering precise depth measurements to detect potholes. Conversely, for subtle potholes that may not trigger LiDAR sensitivity, the camera system ensures detection. By combining these complementary capabilities, the system provides robust and accurate feedback to the user.  
+We present **LiCam**, our innovative approach to developing a **Pothole Detection and Alert System**, designed to enhance road safety by accurately identifying potholes and providing feedback to drivers. This system integrates a camera-based detection mechanism with LiDAR-based analysis, leveraging the strengths of both to ensure reliable performance across varying conditions, particularly in low-light scenarios.
+In low-light conditions, where traditional camera-based systems struggle with visibility and are prone to false positives, the LiDAR system becomes indispensable. LiDAR provides precise depth measurements, detecting potholes with significant accuracy even when lighting is inadequate. Conversely, in well-lit conditions, the camera system complements LiDAR by identifying subtle potholes that might not produce noticeable depth variations. This hybrid approach ensures comprehensive detection regardless of environmental factors.
 The system delivers audio and visual alerts to the driver upon pothole detection, ensuring immediate awareness and aiding in hazard avoidance. Unlike purely simulated setups, this solution has been rigorously tested on real roads with actual potholes, demonstrating its effectiveness in practical conditions.  
 This project reflects our commitment to leveraging advanced sensor technologies to enhance road safety and deliver reliable solutions for real-world applications.
 
@@ -13,5 +13,15 @@ This project reflects our commitment to leveraging advanced sensor technologies 
 ## Technology Readiness Level:
 At the end of the provided timeline, we commit to presenting a prototype of our system tested and demonstrated in a relevant environment (TRL-5 / TRL-6).
 
-# Image of Concept
-<img src="https://github.com/user-attachments/assets/c895fa28-60f9-4dd8-84e8-2952641a4931" width="75%"/>
+# Overview of the System Architecture
+<img src="https://github.com/user-attachments/assets/82c4ae63-441b-4664-8118-608d2679632e" width="70%"/>
+  
+# Block Diagram of System Modules
+<img src="https://github.com/user-attachments/assets/3fa8ad14-9fc4-4b57-9858-411f691241a0" width="55%"/>
+  
+# System's Operational Logic
+<img src="https://github.com/user-attachments/assets/f88c3d94-7632-4d35-b815-3dcb9935cfa7" width="70%"/>
+
+
+
+
