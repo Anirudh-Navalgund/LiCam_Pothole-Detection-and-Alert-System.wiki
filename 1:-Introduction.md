@@ -14,13 +14,13 @@ This project reflects our commitment to leveraging advanced sensor technologies 
 At the end of the provided timeline, we commit to presenting a prototype of our system tested and demonstrated in a relevant environment (TRL-5 / TRL-6).
 
 # Overview of the System Architecture
-<img src="https://github.com/user-attachments/assets/82c4ae63-441b-4664-8118-608d2679632e" width="70%"/>
+<img src="https://github.com/user-attachments/assets/82c4ae63-441b-4664-8118-608d2679632e" width="85%"/>
   
 # Block Diagram of System Modules
-<img src="https://github.com/user-attachments/assets/3fa8ad14-9fc4-4b57-9858-411f691241a0" width="55%"/>
+<img src="https://github.com/user-attachments/assets/3fa8ad14-9fc4-4b57-9858-411f691241a0" width="60%"/>
   
 # System's Operational Logic
-<img src="https://github.com/user-attachments/assets/f88c3d94-7632-4d35-b815-3dcb9935cfa7" width="70%"/>
+<img src="https://github.com/user-attachments/assets/f88c3d94-7632-4d35-b815-3dcb9935cfa7" width="85%"/>
 
 
 
