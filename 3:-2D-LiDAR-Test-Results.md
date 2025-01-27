@@ -29,4 +29,4 @@
 ***
 
 ### Below is the visualization of a contour shift from pothole to clean road on RoboStudio  
-<img src="https://github.com/user-attachments/assets/945508e7-025a-41d4-8139-87d141654836" width="60%"/>
+<img src="https://github.com/user-attachments/assets/56131d3e-689a-4637-a248-a68bc2003567" width="60%"/>
